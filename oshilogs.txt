@@ -12,36 +12,36 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Nirsa =====
-[1]Nirsa       |12:50:46 | 08-12-2026| login OK @znirsa | score=4410 rank=1107
-[1]Nirsa       |12:50:46 | 08-12-2026| serverTime=2026-12-08T12:50:46.000Z local=2026-12-08T12:50:46.386Z
+[1]Nirsa       |14:18:48 | 09-12-2026| login OK @znirsa | score=4440 rank=1077
+[1]Nirsa       |14:18:48 | 09-12-2026| serverTime=2026-12-09T14:18:48.000Z local=2026-12-09T14:18:48.837Z
 --> [1]Nirsa menjalankan: Claim Daily
-[1]Nirsa       |12:50:47 | 08-12-2026| daily: OK +10 poin score=4420
+[1]Nirsa       |14:18:49 | 09-12-2026| daily: OK +10 poin score=4450
 --> [1]Nirsa menjalankan: Auto All Tasks (2 pending)
-[1]Nirsa       |12:50:49 | 08-12-2026| [1/2] fbadb2a5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"fbadb2a5-9871-4171-aefa-86500a817505","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213026161653733 | proof=https://x.com/znirsa/status/2130283561604417618
-[1]Nirsa       |12:50:49 | 08-12-2026| delay 10s...
-[1]Nirsa       |12:51:00 | 08-12-2026| [2/2] bdc9dfa9 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"fbadb2a5-9871-4171-aefa-86500a817505","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213026161653733 | proof=https://x.com/znirsa/status/2130283386953068454
-[1]Nirsa       |12:51:00 | 08-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Nirsa       |12:51:01 | 08-12-2026| [1/1] fbadb2a5 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"fbadb2a5-9871-4171-aefa-86500a817505","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2130261616537338 | proof=https://x.com/znirsa/status/2130283635989175213
+[1]Nirsa       |14:18:51 | 09-12-2026| [1/2] 8e9b6965 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8e9b6965-af6f-4454-85aa-00cd79884016","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213050098570568 | proof=https://x.com/znirsa/status/2130668135877537160
+[1]Nirsa       |14:18:51 | 09-12-2026| delay 10s...
+[1]Nirsa       |14:19:03 | 09-12-2026| [2/2] 0c20213b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8e9b6965-af6f-4454-85aa-00cd79884016","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213050098570568 | proof=https://x.com/znirsa/status/2130668048168254327
+[1]Nirsa       |14:19:03 | 09-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Nirsa       |14:19:04 | 09-12-2026| [1/1] 8e9b6965 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"8e9b6965-af6f-4454-85aa-00cd79884016","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2130500985705681 | proof=https://x.com/znirsa/status/2130668136879652811
 --> [1]Nirsa menjalankan: Watch Anime
-[1]Nirsa       |12:51:02 | 08-12-2026| watch: semua video sudah completed
+[1]Nirsa       |14:19:04 | 09-12-2026| watch: semua video sudah completed
 --> [1]Nirsa menjalankan: Read Article
-[1]Nirsa       |12:51:02 | 08-12-2026| news: 38/38 artikel selesai dibaca
-[1]Nirsa       |12:51:03 | 08-12-2026| mint eligibility: {"userId":"2010889205438922752","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@znirsa","status":"submitted","revision":"83440d99-038f-458e-950a-c631044e5cce","
-[1]Nirsa       |12:51:03 | 08-12-2026| news: semua artikel sudah dibaca
+[1]Nirsa       |14:19:06 | 09-12-2026| news: 38/38 artikel selesai dibaca
+[1]Nirsa       |14:19:06 | 09-12-2026| mint eligibility: {"userId":"2010889205438922752","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@znirsa","status":"submitted","revision":"83440d99-038f-458e-950a-c631044e5cce","
+[1]Nirsa       |14:19:06 | 09-12-2026| news: semua artikel sudah dibaca
 --> [1]Nirsa menjalankan: Quiz Anime
 --> [1]Nirsa menjalankan: Music Missions (realtime, bisa lama!)
-[1]Nirsa       |12:51:04 | 08-12-2026| music: kedua misi sudah tercapai, stop
-[1]Nirsa       |12:51:04 | 08-12-2026| mission music-listens-10: sudah diklaim
-[1]Nirsa       |12:51:04 | 08-12-2026| mission music-minutes-30: sudah diklaim
-[1]Nirsa       |12:51:04 | 08-12-2026| mission anime-completed-3: sudah diklaim
+[1]Nirsa       |14:19:08 | 09-12-2026| music: kedua misi sudah tercapai, stop
+[1]Nirsa       |14:19:08 | 09-12-2026| mission music-listens-10: sudah diklaim
+[1]Nirsa       |14:19:08 | 09-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nirsa       |14:19:08 | 09-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nirsa menjalankan: Claim Missions
-[1]Nirsa       |12:51:05 | 08-12-2026| mission music-listens-10: sudah diklaim
-[1]Nirsa       |12:51:05 | 08-12-2026| mission music-minutes-30: sudah diklaim
-[1]Nirsa       |12:51:05 | 08-12-2026| mission anime-completed-3: sudah diklaim
+[1]Nirsa       |14:19:08 | 09-12-2026| mission music-listens-10: sudah diklaim
+[1]Nirsa       |14:19:08 | 09-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nirsa       |14:19:08 | 09-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nirsa menjalankan: Check Eligibility
 
 --- eligibility [1]Nirsa ---
-  @znirsa | score=4410 rank=1107
+  @znirsa | score=4440 rank=1077
   tasks    [##############------] 5/7
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
@@ -53,17 +53,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Nirsa menjalankan: Read Manga
-[1]Nirsa       |12:51:07 | 08-12-2026| manga: 0/13 chapter belum completed
+[1]Nirsa       |14:19:10 | 09-12-2026| manga: 0/13 chapter belum completed
 --> [1]Nirsa menjalankan: Get Gift
-[1]Nirsa       |12:51:09 | 08-12-2026| gift: 3/12 belum diterima
-[1]Nirsa       |12:51:10 | 08-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nirsa       |12:51:12 | 08-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nirsa       |12:51:15 | 08-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nirsa       |14:19:12 | 09-12-2026| gift: 3/12 belum diterima
+[1]Nirsa       |14:19:12 | 09-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nirsa       |14:19:15 | 09-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nirsa       |14:19:17 | 09-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Nirsa menjalankan: Setup Profile
-[1]Nirsa       |12:51:17 | 08-12-2026| profile: bio="https://x.com/znirsa" fav=kagura rewardAt=1791791516
-[1]Nirsa       |12:51:17 | 08-12-2026| profile: bonus sudah diklaim, skip
+[1]Nirsa       |14:19:19 | 09-12-2026| profile: bio="https://x.com/znirsa" fav=kagura rewardAt=1791791516
+[1]Nirsa       |14:19:19 | 09-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Nirsa menjalankan: Bind Wallet
-[1]Nirsa       |12:51:18 | 08-12-2026| wallet: sudah terikat 96bKZ9id79... (solana)
+[1]Nirsa       |14:19:20 | 09-12-2026| wallet: sudah terikat 96bKZ9id79... (solana)
 
 == RINGKASAN ==
 - Nirsa: daily=claimed | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
